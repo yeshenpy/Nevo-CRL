@@ -6,6 +6,8 @@ Nevo-CRL is a continual reinforcement learning method that maintains a fixed-cap
 
 ## Code Release
 
+TODO: I sincerely apologize for being so busy recently that I wasn't able to update the code on time. I will prioritize organizing the code and submit it by July 15.
+
 The code is currently being prepared for public release.
 
 We will update this repository **no later than June 15, 2026**. The release will include:
